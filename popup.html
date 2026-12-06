@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>WebSentry</title>
+
+    <style>
+        body {
+            width: 300px;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        .status {
+            margin: 20px 0;
+            color: gray;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h2>WebSentry</h2>
+
+    <p>Website Security Auditor</p>
+
+    <div class="status" id="monitoringStatus">
+        Monitoring: OFF
+    </div>
+
+    <button id="toggleMonitoring">
+        Start Monitoring
+    </button>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
