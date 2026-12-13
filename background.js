@@ -1,5 +1,7 @@
 // WebSentry - Background Service Worker
 
+importScripts("network/network_monitor.js");
+
 console.log("WebSentry background service worker loaded!");
 
 // Listen for extension installation
