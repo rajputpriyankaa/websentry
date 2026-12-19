@@ -1,6 +1,6 @@
 // WebSentry - Background Service Worker
 
-importScripts("network/network_monitor.js");
+importScripts("session/session_manager.js", "network/network_monitor.js");
 
 console.log("WebSentry background service worker loaded!");
 
