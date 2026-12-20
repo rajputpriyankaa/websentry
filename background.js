@@ -17,16 +17,28 @@ let isMonitoring = false;
 // Listen for messages from popup
 chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
 
-    if (message.action === "TOGGLE_MONITORING") {
+    if (message.action === "START_MONITORING") {
 
-        isMonitoring = !isMonitoring;
-
-        console.log("Monitoring status:", isMonitoring);
+        startSession();
+        isMonitoring = true;
 
         sendResponse({
             isMonitoring: isMonitoring
         });
+    }
 
+    if (message.action === "STOP_MONITORING") {
+
+        isMonitoring = false;
+        stopSession();
+
+        sendResponse({
+            isMonitoring: isMonitoring
+        });
+    }
+
+    if (message.action === "GET_SESSION_STATUS") {
+        sendResponse(getSessionStatus());
     }
 
     if (message.action === "GET_STATUS") {

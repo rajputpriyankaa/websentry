@@ -7,7 +7,7 @@ chrome.webRequest.onBeforeRequest.addListener((details) => {
 
     const requestRecord = {
         requestId: details.requestId,
-
+        sessionId: currentSessionId,
         request: {
             url: details.url,
             method: details.method,
